@@ -8,7 +8,7 @@ This repository contains parameter files for the Salish Sea Atlantis Model. The 
 
 *CSIRO Report describing the Salish Sea Atlantis model:*
 
-*Porobic J, Pethybridge H, Melbourne-Thomas J, Mynott S, Fulton EA, Gorton R, Hook S, Morzaria- Luna H, Allen S, Ban N, Thomas L, Lovindeer R (2021) [https://drive.google.com/file/d/1S-gJpYJCjQpJ3MKeFbpiBk5Vf_6Zuq4T/view?usp=sharing](Salish Sea Atlantis Model - Parameterisation, calibration and initial results: Direct and indirect ecosystem responses to oil spills and options for interventions). CSIRO Oceans & Atmosphere, Australia.*
+*Porobic J, Pethybridge H, Melbourne-Thomas J, Mynott S, Fulton EA, Gorton R, Hook S, Morzaria- Luna H, Allen S, Ban N, Thomas L, Lovindeer R (2021) [Salish Sea Atlantis Model - Parameterisation, calibration and initial results: Direct and indirect ecosystem responses to oil spills and options for interventions](https://drive.google.com/file/d/1S-gJpYJCjQpJ3MKeFbpiBk5Vf_6Zuq4T/view?usp=sharing/). CSIRO Oceans & Atmosphere, Australia.*
 
 [https://research.csiro.au/atlantis/home/usage-to-date/salish-sea-atlantis-model/](https://research.csiro.au/atlantis/home/usage-to-date/salish-sea-atlantis-model/)
 
